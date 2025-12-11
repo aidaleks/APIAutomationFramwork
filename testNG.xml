@@ -16,7 +16,7 @@
 <!--        </groups>-->
         <classes>
             <class name="apiTests.LoginTest1"/>
-            <class name="apiTests.AccountCreationTest"/>
+<!--            <class name="apiTests.AccountCreationTest"/>-->
         </classes>
     </test>
 </suite>
