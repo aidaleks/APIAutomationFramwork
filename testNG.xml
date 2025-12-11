@@ -1,0 +1,22 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Parallel Test Suite" parallel="methods"
+       thread-count="4">
+
+    <listeners>
+        <listener
+                class-name="listeners.TestListener"/>
+    </listeners>
+
+    <test name="API Tests">
+<!--        <groups>-->
+<!--            <run>-->
+<!--                <include name="auth"/>-->
+<!--                <include name="user"/>-->
+<!--            </run>-->
+<!--        </groups>-->
+        <classes>
+            <class name="apiTests.LoginTest1"/>
+            <class name="apiTests.AccountCreationTest"/>
+        </classes>
+    </test>
+</suite>

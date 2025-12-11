@@ -1,0 +1,435 @@
+14:42:16.519 [main] INFO  listeners.TestListener - Test suite Started!!
+14:42:16.553 [main] INFO  listeners.TestListener - Startedlogin
+14:42:16.554 [main] INFO  listeners.TestListener - DescriptionVerify login functionality
+14:42:19.494 [main] INFO  listeners.TestListener - Success!!login
+14:42:19.496 [main] INFO  listeners.TestListener - Test suite finished!!
+14:44:35.309 [main] INFO  listeners.TestListener - Test suite Started!!
+14:44:35.337 [main] INFO  listeners.TestListener - StartedaccountCreation
+14:44:35.337 [main] INFO  listeners.TestListener - DescriptionVerify account creation functionality
+14:44:37.687 [main] INFO  listeners.TestListener - Success!!accountCreation
+14:44:37.688 [main] INFO  listeners.TestListener - Test suite finished!!
+14:48:22.840 [main] INFO  listeners.TestListener - Test suite Started!!
+14:48:22.868 [main] INFO  listeners.TestListener - StartedaccountCreation
+14:48:22.868 [main] INFO  listeners.TestListener - DescriptionVerify account creation functionality
+14:48:25.343 [main] ERROR listeners.TestListener - Failed!!accountCreation
+14:48:25.349 [main] INFO  listeners.TestListener - Test suite finished!!
+11:25:08.655 [main] INFO  listeners.TestListener - Test suite Started!!
+11:25:08.687 [main] INFO  listeners.TestListener - Startedlogin
+11:25:08.687 [main] INFO  listeners.TestListener - DescriptionVerify login functionality
+11:25:09.659 [main] INFO  loggingFilter.LoggingFilter - Base URIhttps://swift.techwithjatin.com/
+11:25:09.659 [main] INFO  loggingFilter.LoggingFilter - request HeaderAccept=*/*
+Content-Type=application/json
+11:25:09.659 [main] INFO  loggingFilter.LoggingFilter - request payload{"username":"aida","password":"aida1234"}
+11:25:11.728 [main] INFO  loggingFilter.LoggingFilter - Response Status: 200
+11:25:11.728 [main] INFO  loggingFilter.LoggingFilter - Response HeadersDate=Wed, 10 Dec 2025 07:25:11 GMT
+Server=Apache/2.4.58 (Ubuntu)
+Strict-Transport-Security=max-age=31536000; includeSubDomains
+X-Frame-Options=SAMEORIGIN
+X-Content-Type-Options=nosniff
+X-XSS-Protection=1; mode=block
+Vary=Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Keep-Alive=timeout=5, max=100
+Connection=Keep-Alive
+Transfer-Encoding=chunked
+11:25:11.730 [main] INFO  loggingFilter.LoggingFilter - Response Body: {"token":"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhaWRhIiwiaWF0IjoxNzY1MzUxNTExLCJleHAiOjE3NjUzNTUxMTF9.FIgcqgEt_zttBuRaPBhyUmDmGZ1tfJRljjC3tAl5PoA","type":"Bearer","id":2733,"username":"aida","email":"aida.aleksanyan1@gmail.com","roles":["ROLE_USER"]}
+11:25:11.802 [main] INFO  listeners.TestListener - Success!!login
+11:25:11.804 [main] INFO  listeners.TestListener - Test suite finished!!
+12:32:04.056 [main] INFO  listeners.TestListener - Test suite Started!!
+12:32:04.072 [main] INFO  listeners.TestListener - Startedlogin
+12:32:04.072 [main] INFO  listeners.TestListener - DescriptionVerify login functionality
+12:32:05.049 [main] INFO  loggingFilter.LoggingFilter - Base URIhttps://swift.techwithjatin.com/
+12:32:05.049 [main] INFO  loggingFilter.LoggingFilter - request HeaderAccept=*/*
+Content-Type=application/json
+12:32:05.049 [main] INFO  loggingFilter.LoggingFilter - request payload{"username":"aida","password":"aida1234"}
+12:32:06.961 [main] INFO  loggingFilter.LoggingFilter - Response Status: 200
+12:32:06.961 [main] INFO  loggingFilter.LoggingFilter - Response HeadersDate=Wed, 10 Dec 2025 08:32:07 GMT
+Server=Apache/2.4.58 (Ubuntu)
+Strict-Transport-Security=max-age=31536000; includeSubDomains
+X-Frame-Options=SAMEORIGIN
+X-Content-Type-Options=nosniff
+X-XSS-Protection=1; mode=block
+Vary=Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Keep-Alive=timeout=5, max=100
+Connection=Keep-Alive
+Transfer-Encoding=chunked
+12:32:06.966 [main] INFO  loggingFilter.LoggingFilter - Response Body: {"token":"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhaWRhIiwiaWF0IjoxNzY1MzU1NTI2LCJleHAiOjE3NjUzNTkxMjZ9.tjFsTbYpi9m5kEe0MdvexgymQAQLqVfrZ045xj6hFW0","type":"Bearer","id":2733,"username":"aida","email":"aida.aleksanyan1@gmail.com","roles":["ROLE_USER"]}
+12:32:07.030 [main] INFO  listeners.TestListener - Success!!login
+12:32:07.032 [main] INFO  listeners.TestListener - Test suite finished!!
+12:33:50.232 [main] INFO  listeners.TestListener - Test suite Started!!
+12:33:50.281 [TestNG-test-API Tests-1] INFO  listeners.TestListener - Startedlogin
+12:33:50.281 [TestNG-test-API Tests-2] INFO  listeners.TestListener - StartedaccountCreation
+12:33:50.281 [TestNG-test-API Tests-1] INFO  listeners.TestListener - DescriptionVerify login functionality
+12:33:50.281 [TestNG-test-API Tests-2] INFO  listeners.TestListener - DescriptionVerify account creation functionality
+12:33:51.386 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Base URIhttps://swift.techwithjatin.com/
+12:33:51.386 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Base URIhttps://swift.techwithjatin.com/
+12:33:51.387 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - request HeaderAccept=*/*
+Content-Type=application/json
+12:33:51.387 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - request HeaderAccept=*/*
+Content-Type=application/json
+12:33:51.387 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - request payload{"username":"aida","password":"aida1234"}
+12:33:51.387 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - request payload{"username":"Lilia","password":"lilia","email":"lilia@yahoo.com","firstName":"Lilia","lastName":"Aramyan","mobileNumber":"7777777777"}
+12:33:51.387 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Base URIhttps://swift.techwithjatin.com/
+12:33:51.387 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - request HeaderAccept=*/*
+Content-Type=application/json
+12:33:51.387 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - request payload{"username":"Lilia","password":"lilia","email":"lilia@yahoo.com","firstName":"Lilia","lastName":"Aramyan","mobileNumber":"7777777777"}
+12:33:51.387 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Base URIhttps://swift.techwithjatin.com/
+12:33:51.387 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - request HeaderAccept=*/*
+Content-Type=application/json
+12:33:51.387 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - request payload{"username":"aida","password":"aida1234"}
+12:33:53.033 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response Status: 500
+12:33:53.033 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response HeadersDate=Thu, 11 Dec 2025 08:33:52 GMT
+Server=Apache/2.4.58 (Ubuntu)
+Strict-Transport-Security=max-age=31536000; includeSubDomains
+X-Frame-Options=SAMEORIGIN
+X-Content-Type-Options=nosniff
+X-XSS-Protection=1; mode=block
+Vary=Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Connection=close
+Transfer-Encoding=chunked
+12:33:53.046 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response Body: {"timestamp":"2025-12-11 08:33:52","status":500,"error":"System Error","message":"An unexpected error occurred","path":"uri=/api/auth/signup","solution":"Please try again later or contact support","errorCode":"SYS_001"}
+12:33:53.046 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response Status: 500
+12:33:53.046 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response HeadersDate=Thu, 11 Dec 2025 08:33:52 GMT
+Server=Apache/2.4.58 (Ubuntu)
+Strict-Transport-Security=max-age=31536000; includeSubDomains
+X-Frame-Options=SAMEORIGIN
+X-Content-Type-Options=nosniff
+X-XSS-Protection=1; mode=block
+Vary=Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Connection=close
+Transfer-Encoding=chunked
+12:33:53.046 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response Body: {"timestamp":"2025-12-11 08:33:52","status":500,"error":"System Error","message":"An unexpected error occurred","path":"uri=/api/auth/signup","solution":"Please try again later or contact support","errorCode":"SYS_001"}
+12:33:53.078 [TestNG-test-API Tests-2] ERROR listeners.TestListener - Failed!!accountCreation
+12:33:53.376 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response Status: 200
+12:33:53.376 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response HeadersDate=Thu, 11 Dec 2025 08:33:53 GMT
+Server=Apache/2.4.58 (Ubuntu)
+Strict-Transport-Security=max-age=31536000; includeSubDomains
+X-Frame-Options=SAMEORIGIN
+X-Content-Type-Options=nosniff
+X-XSS-Protection=1; mode=block
+Vary=Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Keep-Alive=timeout=5, max=100
+Connection=Keep-Alive
+Transfer-Encoding=chunked
+12:33:53.378 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response Body: {"token":"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhaWRhIiwiaWF0IjoxNzY1NDQyMDMzLCJleHAiOjE3NjU0NDU2MzN9.GUPVv9izAwEkvQxznfdWnxRutar-WvyLS001vVoexZg","type":"Bearer","id":2733,"username":"aida","email":"aida.aleksanyan1@gmail.com","roles":["ROLE_USER"]}
+12:33:53.380 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response Status: 200
+12:33:53.380 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response HeadersDate=Thu, 11 Dec 2025 08:33:53 GMT
+Server=Apache/2.4.58 (Ubuntu)
+Strict-Transport-Security=max-age=31536000; includeSubDomains
+X-Frame-Options=SAMEORIGIN
+X-Content-Type-Options=nosniff
+X-XSS-Protection=1; mode=block
+Vary=Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Keep-Alive=timeout=5, max=100
+Connection=Keep-Alive
+Transfer-Encoding=chunked
+12:33:53.380 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response Body: {"token":"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhaWRhIiwiaWF0IjoxNzY1NDQyMDMzLCJleHAiOjE3NjU0NDU2MzN9.GUPVv9izAwEkvQxznfdWnxRutar-WvyLS001vVoexZg","type":"Bearer","id":2733,"username":"aida","email":"aida.aleksanyan1@gmail.com","roles":["ROLE_USER"]}
+12:33:53.419 [TestNG-test-API Tests-1] INFO  listeners.TestListener - Success!!login
+12:33:53.455 [main] INFO  listeners.TestListener - Test suite finished!!
+12:47:38.792 [main] INFO  listeners.TestListener - Test suite Started!!
+12:47:38.820 [TestNG-test-API Tests-1] INFO  listeners.TestListener - Startedlogin
+12:47:38.820 [TestNG-test-API Tests-2] INFO  listeners.TestListener - StartedaccountCreation
+12:47:38.820 [TestNG-test-API Tests-1] INFO  listeners.TestListener - DescriptionVerify login functionality
+12:47:38.820 [TestNG-test-API Tests-2] INFO  listeners.TestListener - DescriptionVerify account creation functionality
+12:47:39.711 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Base URIhttps://swift.techwithjatin.com/
+12:47:39.711 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Base URIhttps://swift.techwithjatin.com/
+12:47:39.712 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - request HeaderAccept=*/*
+Content-Type=application/json
+12:47:39.712 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - request HeaderAccept=*/*
+Content-Type=application/json
+12:47:39.712 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - request payload{"username":"Lilia","password":"lilia","email":"lilia@yahoo.com","firstName":"Lilia","lastName":"Aramyan","mobileNumber":"7777777777"}
+12:47:39.712 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - request payload{"username":"aida","password":"aida1234"}
+12:47:39.715 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Base URIhttps://swift.techwithjatin.com/
+12:47:39.715 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - request HeaderAccept=*/*
+Content-Type=application/json
+12:47:39.715 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Base URIhttps://swift.techwithjatin.com/
+12:47:39.715 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - request payload{"username":"aida","password":"aida1234"}
+12:47:39.715 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - request HeaderAccept=*/*
+Content-Type=application/json
+12:47:39.716 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - request payload{"username":"Lilia","password":"lilia","email":"lilia@yahoo.com","firstName":"Lilia","lastName":"Aramyan","mobileNumber":"7777777777"}
+12:47:41.349 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response Status: 500
+12:47:41.349 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response HeadersDate=Thu, 11 Dec 2025 08:47:41 GMT
+Server=Apache/2.4.58 (Ubuntu)
+Strict-Transport-Security=max-age=31536000; includeSubDomains
+X-Frame-Options=SAMEORIGIN
+X-Content-Type-Options=nosniff
+X-XSS-Protection=1; mode=block
+Vary=Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Connection=close
+Transfer-Encoding=chunked
+12:47:41.357 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response Body: {"timestamp":"2025-12-11 08:47:41","status":500,"error":"System Error","message":"An unexpected error occurred","path":"uri=/api/auth/signup","solution":"Please try again later or contact support","errorCode":"SYS_001"}
+12:47:41.357 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response Status: 500
+12:47:41.357 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response HeadersDate=Thu, 11 Dec 2025 08:47:41 GMT
+Server=Apache/2.4.58 (Ubuntu)
+Strict-Transport-Security=max-age=31536000; includeSubDomains
+X-Frame-Options=SAMEORIGIN
+X-Content-Type-Options=nosniff
+X-XSS-Protection=1; mode=block
+Vary=Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Connection=close
+Transfer-Encoding=chunked
+12:47:41.358 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response Body: {"timestamp":"2025-12-11 08:47:41","status":500,"error":"System Error","message":"An unexpected error occurred","path":"uri=/api/auth/signup","solution":"Please try again later or contact support","errorCode":"SYS_001"}
+12:47:41.392 [TestNG-test-API Tests-2] ERROR listeners.TestListener - Failed!!accountCreation
+12:47:41.398 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response Status: 200
+12:47:41.398 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response HeadersDate=Thu, 11 Dec 2025 08:47:41 GMT
+Server=Apache/2.4.58 (Ubuntu)
+Strict-Transport-Security=max-age=31536000; includeSubDomains
+X-Frame-Options=SAMEORIGIN
+X-Content-Type-Options=nosniff
+X-XSS-Protection=1; mode=block
+Vary=Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Keep-Alive=timeout=5, max=100
+Connection=Keep-Alive
+Transfer-Encoding=chunked
+12:47:41.398 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response Body: {"token":"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhaWRhIiwiaWF0IjoxNzY1NDQyODYxLCJleHAiOjE3NjU0NDY0NjF9.a7u_OQ2jQ5BaxPlgZBuzOoJcsVtcVWFOEg-CzAHBYP4","type":"Bearer","id":2733,"username":"aida","email":"aida.aleksanyan1@gmail.com","roles":["ROLE_USER"]}
+12:47:41.399 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response Status: 200
+12:47:41.399 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response HeadersDate=Thu, 11 Dec 2025 08:47:41 GMT
+Server=Apache/2.4.58 (Ubuntu)
+Strict-Transport-Security=max-age=31536000; includeSubDomains
+X-Frame-Options=SAMEORIGIN
+X-Content-Type-Options=nosniff
+X-XSS-Protection=1; mode=block
+Vary=Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Keep-Alive=timeout=5, max=100
+Connection=Keep-Alive
+Transfer-Encoding=chunked
+12:47:41.399 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response Body: {"token":"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhaWRhIiwiaWF0IjoxNzY1NDQyODYxLCJleHAiOjE3NjU0NDY0NjF9.a7u_OQ2jQ5BaxPlgZBuzOoJcsVtcVWFOEg-CzAHBYP4","type":"Bearer","id":2733,"username":"aida","email":"aida.aleksanyan1@gmail.com","roles":["ROLE_USER"]}
+12:47:41.444 [TestNG-test-API Tests-1] INFO  listeners.TestListener - Success!!login
+12:47:41.447 [main] INFO  listeners.TestListener - Test suite finished!!
+13:01:21.230 [main] INFO  listeners.TestListener - Test suite Started!!
+13:01:21.267 [TestNG-test-API Tests-2] INFO  listeners.TestListener - StartedaccountCreation
+13:01:21.267 [TestNG-test-API Tests-1] INFO  listeners.TestListener - Startedlogin
+13:01:21.267 [TestNG-test-API Tests-2] INFO  listeners.TestListener - DescriptionVerify account creation functionality
+13:01:21.267 [TestNG-test-API Tests-1] INFO  listeners.TestListener - DescriptionVerify login functionality
+13:01:22.208 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Base URIhttps://swift.techwithjatin.com/
+13:01:22.208 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Base URIhttps://swift.techwithjatin.com/
+13:01:22.208 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - request HeaderAccept=*/*
+Content-Type=application/json
+13:01:22.208 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - request HeaderAccept=*/*
+Content-Type=application/json
+13:01:22.212 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - request payload{"username":"Lilia","password":"lilia","email":"lilia@yahoo.com","firstName":"Lilia","lastName":"Aramyan","mobileNumber":"7777777777"}
+13:01:22.212 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - request payload{"username":"aida","password":"aida1234"}
+13:01:22.214 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Base URIhttps://swift.techwithjatin.com/
+13:01:22.214 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - request HeaderAccept=*/*
+Content-Type=application/json
+13:01:22.214 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - request payload{"username":"aida","password":"aida1234"}
+13:01:22.214 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Base URIhttps://swift.techwithjatin.com/
+13:01:22.214 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - request HeaderAccept=*/*
+Content-Type=application/json
+13:01:22.214 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - request payload{"username":"Lilia","password":"lilia","email":"lilia@yahoo.com","firstName":"Lilia","lastName":"Aramyan","mobileNumber":"7777777777"}
+13:01:24.290 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response Status: 500
+13:01:24.290 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response HeadersDate=Thu, 11 Dec 2025 09:01:24 GMT
+Server=Apache/2.4.58 (Ubuntu)
+Strict-Transport-Security=max-age=31536000; includeSubDomains
+X-Frame-Options=SAMEORIGIN
+X-Content-Type-Options=nosniff
+X-XSS-Protection=1; mode=block
+Vary=Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Connection=close
+Transfer-Encoding=chunked
+13:01:24.300 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response Body: {"timestamp":"2025-12-11 09:01:24","status":500,"error":"System Error","message":"An unexpected error occurred","path":"uri=/api/auth/signup","solution":"Please try again later or contact support","errorCode":"SYS_001"}
+13:01:24.300 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response Status: 500
+13:01:24.300 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response HeadersDate=Thu, 11 Dec 2025 09:01:24 GMT
+Server=Apache/2.4.58 (Ubuntu)
+Strict-Transport-Security=max-age=31536000; includeSubDomains
+X-Frame-Options=SAMEORIGIN
+X-Content-Type-Options=nosniff
+X-XSS-Protection=1; mode=block
+Vary=Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Connection=close
+Transfer-Encoding=chunked
+13:01:24.304 [TestNG-test-API Tests-2] INFO  loggingFilter.LoggingFilter - Response Body: {"timestamp":"2025-12-11 09:01:24","status":500,"error":"System Error","message":"An unexpected error occurred","path":"uri=/api/auth/signup","solution":"Please try again later or contact support","errorCode":"SYS_001"}
+13:01:24.331 [TestNG-test-API Tests-2] ERROR listeners.TestListener - Failed!!accountCreation
+13:01:24.353 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response Status: 200
+13:01:24.353 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response HeadersDate=Thu, 11 Dec 2025 09:01:24 GMT
+Server=Apache/2.4.58 (Ubuntu)
+Strict-Transport-Security=max-age=31536000; includeSubDomains
+X-Frame-Options=SAMEORIGIN
+X-Content-Type-Options=nosniff
+X-XSS-Protection=1; mode=block
+Vary=Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Keep-Alive=timeout=5, max=100
+Connection=Keep-Alive
+Transfer-Encoding=chunked
+13:01:24.355 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response Body: {"token":"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhaWRhIiwiaWF0IjoxNzY1NDQzNjg0LCJleHAiOjE3NjU0NDcyODR9.fUkhFiggVC9Euq4UbJ3CNDTVsE07D7LMMH74csq1JfE","type":"Bearer","id":2733,"username":"aida","email":"aida.aleksanyan1@gmail.com","roles":["ROLE_USER"]}
+13:01:24.355 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response Status: 200
+13:01:24.355 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response HeadersDate=Thu, 11 Dec 2025 09:01:24 GMT
+Server=Apache/2.4.58 (Ubuntu)
+Strict-Transport-Security=max-age=31536000; includeSubDomains
+X-Frame-Options=SAMEORIGIN
+X-Content-Type-Options=nosniff
+X-XSS-Protection=1; mode=block
+Vary=Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Keep-Alive=timeout=5, max=100
+Connection=Keep-Alive
+Transfer-Encoding=chunked
+13:01:24.355 [TestNG-test-API Tests-1] INFO  loggingFilter.LoggingFilter - Response Body: {"token":"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhaWRhIiwiaWF0IjoxNzY1NDQzNjg0LCJleHAiOjE3NjU0NDcyODR9.fUkhFiggVC9Euq4UbJ3CNDTVsE07D7LMMH74csq1JfE","type":"Bearer","id":2733,"username":"aida","email":"aida.aleksanyan1@gmail.com","roles":["ROLE_USER"]}
+13:01:24.396 [TestNG-test-API Tests-1] INFO  listeners.TestListener - Success!!login
+13:01:24.398 [main] INFO  listeners.TestListener - Test suite finished!!
